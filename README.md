@@ -22,6 +22,7 @@ Texas, USA • The University of Texas at Austin (Economics & Government)
 
 ---
 
-## Flagship Repository
+## Flagship Repositories
 
+- **[jdishongh3/mcp-lattice](https://github.com/jdishongh3/mcp-lattice)** — Zero-dependency runtime **Dual-Lattice Information-Flow Control (IFC)**, cryptographic MCP manifest rug-pull quarantine, 7-channel secret exfiltration firewall, and SHA-256 hash-chained forensic proxy for live `stdio` MCP servers (`~38 µs`/call). **[Live Interactive Forensic Report →](https://jdishongh3.github.io/mcp-lattice/demo-report.html)**
 - **[jdishongh3/trajectory-gap](https://github.com/jdishongh3/trajectory-gap)** — Open-source Python/Pydantic v2 reference primitives for enterprise agentic security (`airlock`, `mcp_pinning`, `commit_ladder`, `tcr_harness`, `scorecard`).
