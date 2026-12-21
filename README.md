@@ -1,17 +1,24 @@
 # Jacob William Dishongh (`@jdishongh3`)
 
-**Principal AI Security Architect • Adversarial Systems Researcher • Technical Author**  
-Texas, USA • The University of Texas at Austin (Economics & Government)  
-**Portfolio & Reference Architecture:** [https://jdishongh3.github.io/trajectory-gap/](https://jdishongh3.github.io/trajectory-gap/)
+**Founder, TrajectoryGate • Principal AI Security Architect • Adversarial Systems Researcher • Technical Author**  
+Texas, USA • The University of Texas at Austin (Economics & Government)
+
+[![TrajectoryGate v1.0.0 GA](https://img.shields.io/badge/TrajectoryGate-v1.0.0_GA-10b981.svg)](https://jdishongh3.github.io/trajectory-gap/)
+[![Live Security Lab](https://img.shields.io/badge/Interactive-Security_Lab-38bdf8.svg)](https://jdishongh3.github.io/trajectory-gap/lab.html)
+[![Investor Deck](https://img.shields.io/badge/Enterprise_%26_Investor-10--Slide_Deck-0ea5e9.svg)](https://jdishongh3.github.io/trajectory-gap/deck.html)
+[![CompactionGuard v1.0.0](https://img.shields.io/badge/CompactionGuard-v1.0.0_GA-a78bfa.svg)](https://github.com/jdishongh3/compaction-guard)
+[![Book ISBN](https://img.shields.io/badge/Monograph_ISBN-979--8--1541--3749--9-f59e0b.svg)](#published-books)
+
+> **Building [TrajectoryGate](https://jdishongh3.github.io/trajectory-gap/)** — deterministic supply-chain lockfiles (`mcp.lock` + NIST P-256 SLSA v1.0), post-compaction three-plane Unix-socket airlocks ([CompactionGuard](https://github.com/jdishongh3/compaction-guard)), `2-of-N` FIDO2 Passkey Commit Authority, and hash-chained Memory Plane cyber-recovery for enterprise AI agents.
 
 ---
 
 ## Core Engineering & Research Domains
 
-- **Agentic AI, MCP & Developer CLI Security:** Two-Room Pydantic Airlocks, Four-Plane Agent Separation, cryptographic MCP tool-manifest SHA-256 pinning, and parameter-bound Commit Ladders.
+- **Enterprise Agentic AI & MCP Security (TrajectoryGate):** Two-Room Pydantic Airlocks, Four-Plane Agent Separation, NIST P-256 SLSA v1.0 `mcp.lock` attestation, CycloneDX 1.6 AI-BOM, `2-of-N` FIDO2 Passkey Quorum Commit Ladders, and three-plane post-compaction Unix-socket isolation.
 - **Statistical Multi-Turn Red Teaming (`TCR@N`):** Quantifying multi-turn Trajectory Compromise Rates, RAG/context taint propagation, and epistemic drift with 95% Wilson confidence bounds.
-- **Mobile & Endpoint Artifact Forensics:** Hardened mobile posture verification (iOS Lockdown Mode, MVT STIX2 sweeps, SQLite/plist/TCC telemetry, and USB/wireless pairing-surface parity).
-- **High-Throughput Python Data & GTM Signal Engineering:** 32-thread `ProcessPoolExecutor` geospatial ETL across 254 Texas counties and schema-validated B2B event pipelines.
+- **Post-Quantum Cryptography & Formal Verification:** Bare-metal AVX2 NIST FIPS 203/204/205 implementations, Lean 4 kernel-checked security theorems (`0 sorry`), `zk-STARK` & TFHE FHE policy evaluation, and `3-of-5` threshold PQ MPC.
+- **High-Throughput Distributed Systems & Security Telemetry:** Multi-process Python, C++20, Go, and Rust ingestion pipelines, schema-validated data airlocks, mobile/endpoint artifact forensics, and tamper-evident Merkle/WORM audit ledgers.
 
 ---
 
